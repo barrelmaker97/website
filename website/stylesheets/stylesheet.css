@@ -15,7 +15,6 @@ body {
 
 .page-header {
 	padding: 2rem 1rem;
-	color: #ffffff;
 	text-align: center;
 	background-image: linear-gradient(45deg, #4d7a2b 5%, #266e66 30%, #4361c2);
 	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
@@ -45,7 +44,6 @@ a:focus-visible {
 .tagline {
 	margin: 0;
 	font-size: 1rem;
-	font-weight: normal;
 }
 
 .main-content {
@@ -53,7 +51,7 @@ a:focus-visible {
 	font-size: 1rem;
 }
 
-.main-content :first-child {
+.main-content > :first-child {
 	margin-top: 0;
 }
 
