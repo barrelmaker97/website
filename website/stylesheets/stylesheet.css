@@ -3,6 +3,7 @@
 }
 
 html {
+	color-scheme: dark;
 	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
 }
 
@@ -112,5 +113,28 @@ a:focus-visible {
 	.site-footer {
 		max-width: 52rem;
 		margin: 0 auto;
+	}
+}
+
+@media print {
+	html {
+		color-scheme: light;
+	}
+	body {
+		color: #000000;
+		background-color: #ffffff;
+	}
+	.page-header {
+		padding: 1rem 0;
+		background-image: none;
+		box-shadow: none;
+	}
+	.main-content h2,
+	.site-footer-credits,
+	a {
+		color: #000000;
+	}
+	.site-footer {
+		border-top-color: #cccccc;
 	}
 }
