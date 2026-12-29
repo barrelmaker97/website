@@ -4,8 +4,6 @@
 
 html {
 	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
-	-webkit-text-size-adjust: 100%;
-	tab-size: 4;
 }
 
 body {
@@ -59,7 +57,7 @@ a:focus-visible {
 	margin-top: 0;
 }
 
-.main-content h1, .main-content h2, .main-content h3, .main-content h4, .main-content h5, .main-content h6 {
+.main-content h2 {
 	margin-top: 2rem;
 	margin-bottom: 1rem;
 	font-weight: normal;
@@ -78,7 +76,7 @@ a:focus-visible {
 	color: #bdae93;
 }
 
-@media screen and (min-width: 42em) {
+@media (min-width: 42em) {
 	.page-header {
 		padding: 3rem 1rem;
 	}
@@ -98,7 +96,7 @@ a:focus-visible {
 	}
 }
 
-@media screen and (min-width: 64em) {
+@media (min-width: 64em) {
 	.page-header {
 		padding: 8rem 1rem;
 	}
